@@ -19,7 +19,7 @@
      savedRestaurantIds: [6]
     },
   },
-  restaurants: {
+  restaurantsOverview: {
   　1: {
      id: 1,
      name: "Alexander's Steakhouse",
@@ -31,7 +31,13 @@
     1:{
      id: 1,
      neighborhood: "SOMA",
-     operationHours: Daily 5:30 pm–9:00 pm
+     operationHours: Daily 5:30 pm–9:00 pm,
+     dining_style: "Fine Dining",
+     dress_code: "Business Casual",
+     parking_details: "Valet parking is currently not available.",
+     payment_options: "AMEX, Discover, JCB, MasterCard, Visa",
+     website: "http://www.alexanderssteakhousesf.com/",
+     phone_number: 222-555-666
     }
   },
   reviews: {
