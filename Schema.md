@@ -19,7 +19,7 @@
 - `has_many` `comments`
 
 ## `restaurants_overview`
-| **column name**   | **data type** | **details**           |
+| Column name       | Data type     | Details                        |
 |-------------------|---------------|-----------------------|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed     |
