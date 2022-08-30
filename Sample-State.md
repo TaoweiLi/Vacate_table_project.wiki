@@ -8,15 +8,12 @@
      email: "matgo@gmail.com",
      phone: 111-333-444,
      reservationIds: [2, 5, 8, 15],
-     savedRestaurantIds: [6, 12]
     },
   　2: {
      id: 2,
      username: "Teresa Palmer",
      email: "tp1986@gmail.com",
      phone: 111-444-555,
-     reservationIds: [7, 17]
-     savedRestaurantIds: [6]
     },
   },
   restaurantsOverview: {
