@@ -6,14 +6,13 @@
      id: 1,
      username: "Matthew Goode",
      email: "matgo@gmail.com",
-     phone: 111-333-444,
-     reservationIds: [2, 5, 8, 15],
+     phone: 111-333-444
     },
   　2: {
      id: 2,
      username: "Teresa Palmer",
      email: "tp1986@gmail.com",
-     phone: 111-444-555,
+     phone: 111-444-555
     },
   },
   restaurantsOverview: {
