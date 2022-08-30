@@ -5,7 +5,7 @@
 |----------------------------|-------------|--------------------------------|
 |<code>id</code>             | integer     | not null, primary key          |
 |<code>first_name</code>     | string      | not null                       |
-|<code>first_name</code>     | string      | not null                       |
+|<code>last_name</code>     | string      | not null                       |
 |<code>email</code>          | string      | not null, indexed, unique      |
 |<code>phone_number</code>   | string      | not null                       |
 |<code>session_token</code>  | string      | not null, indexed, unique      |
