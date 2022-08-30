@@ -1,4 +1,4 @@
-### MVP List
+## MVP List
 
 vacateTable is a clone project of openTable. On vacateTable users are able to search restaurants and reserve a table on a specific restaurant. Users are also able to rate/review past reservations.
 
