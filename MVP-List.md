@@ -25,4 +25,4 @@ vacateTable is a clone project of openTable. On vacateTable users are able to se
 - Users can rate and review past reservations.
 - Users can edit, delete their ratings/reviews.
 
-### 7. Production README(0.5 day)
+### 7. Production README(1/2 day)
