@@ -16,7 +16,7 @@
 - index on `email`, unique: true
 - index on `session_token`, unique: true
 - `has_many` `reservations`
-- `has_many` `comments`
+- `has_many` `reviews`
 
 ## `restaurants_overview`
 | Column name       | Data type     | Details               |
@@ -43,9 +43,8 @@
 | `updated_at`      | datetime      | not null              |
 | `created_at`      | datetime      | not null              |
 
-- index on `name`
-- `has_many` `comments`
-- `has_many` `commenters`
+- `has_many` `reviews`
+- `has_many` `reviewers`
 
 ## `reviews`
 | Column name       | Data type     | Details                        |
