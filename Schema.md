@@ -63,6 +63,22 @@
 - index on `user_id`
 - index on `restaurant_id` 
 
+## `reservations`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `date`          | datetime      | not null              |
+| `time`          | datetime      | not null              |
+| `party_size`    | integer       | not null              |
+| `restaurant_id` | integer       | not null, foreign key |
+| `user_id`       | integer       | not null, foreign key |
+| `updated_at`    | datetime      | not null              |
+| `created_at`    | datetime      | not null              |
+
+- index on `restaurant_id`
+- index on `user_id`
+- `belongs_to` `user`
+- `belongs_to` `restaurant`
 
 
 
