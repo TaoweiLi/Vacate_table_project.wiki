@@ -1,17 +1,17 @@
 # Database Schema
 
 ## <code>users</code>
-| Column name                | Data type   | Details                        |
-|----------------------------|-------------|--------------------------------|
-|`id`             | integer     | not null, primary key          |
-|<code>first_name</code>     | string      | not null                       |
-|<code>last_name</code>     | string      | not null                       |
-|<code>email</code>          | string      | not null, indexed, unique      |
-|<code>phone_number</code>   | string      | not null                       |
-|<code>session_token</code>  | string      | not null, indexed, unique      |
-|<code>password_digest</code>| string      | not null                       |
-|<code>created_at</code>     | datetime    | not null                       |
-|<code>updated_at</code>     | datetime    | not null                       |
+| Column name         | Data type   | Details                        |
+|---------------------|-------------|--------------------------------|
+|`id`                 | integer     | not null, primary key          |
+|`first_name`         | string      | not null                       |
+|`last_name`          | string      | not null                       |
+|`email`              | string      | not null, indexed, unique      |
+|`phone_number`       | string      | not null                       |
+|`session_token`      | string      | not null, indexed, unique      |
+|`password_digest`    | string      | not null                       |
+|`created_at`         | datetime    | not null                       |
+|`updated_at`         | datetime    | not null                       |
 
 - index on `email`, unique: true
 - index on `session_token`, unique: true
