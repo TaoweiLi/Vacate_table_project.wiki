@@ -24,7 +24,7 @@
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed     |
 | `address`         | string        | not null              |
-| `description`     | text          | not null, limit: 280  |
+| `description`     | text          | not null              |
 | `cuisine`         | string        | not null              |
 | `expense`         | integer       |                       |
 
