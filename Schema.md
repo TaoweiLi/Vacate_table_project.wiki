@@ -17,5 +17,30 @@
 - index on `session_token`, unique: true
 - `has_many` `reservations`
 - `has_many` `comments`
-- `has_many` `saved_restaurants`
-- `has_many` `commented_restaurants`
+
+## `restaurants_overview`
+| **column name**   | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | integer       | not null, primary key |
+| `name`            | string        | not null, indexed     |
+| `address`         | string        | not null              |
+| `description`     | text          | not null, limit: 280  |
+| `cuisine`         | string        | not null              |
+| `expense`         | integer       |                       |
+
+
+## `additional_information`
+| `neighborhood`    | string        |                       |
+| `operation_hours` | string        |                       |
+| `dining_style`    | string        |                       |
+| `dress_code`      | string        |                       |
+| `parking_details` | string        |                       |
+| `payment_options` | string        |                       |
+
+| `phone_number`    | integer       |                       |
+| `updated_at`      | datetime      | not null              |
+| `created_at`      | datetime      | not null              |
+
+- index on `name`
+- `has_many` `comments`
+- `has_many` `commenters`
