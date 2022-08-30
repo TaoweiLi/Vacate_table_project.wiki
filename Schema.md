@@ -33,7 +33,7 @@
 | Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
 | `neighborhood`    | string        |                       |
-| `operation_hours` | string        |                       |
+| `operation_hours` | datetime      |                       |
 | `dining_style`    | string        |                       |
 | `dress_code`      | string        |                       |
 | `parking_details` | string        |                       |
