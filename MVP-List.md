@@ -14,9 +14,12 @@ vacateTable is a clone of openTable. On vacateTable users are able to search res
 - Users can view, edit and delete their reservations in user profile.
 
 ### 5. Search()
+- Users can use search filed to search restaurants.
+- Users can filter the search based on restaurants categories.
 
 ### 6. Ratings/Reviews()
-
+- Users can rate and review past reservations.
+- Users can edit, delete their ratings/reviews.
 
 
 
