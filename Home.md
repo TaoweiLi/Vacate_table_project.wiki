@@ -6,6 +6,6 @@ Welcome to the vacateTable wiki!
 
 - [MVP List](https://github.com/TaoweiLi/Vacate_table_project/wiki/MVP-List)
 - [Schema]()
-- [Sample State]()
+- [Sample State](https://github.com/TaoweiLi/Vacate_table_project/wiki/Sample-State)
 - [Frontend Routes and Components]()
 - [Backend Routes]()
