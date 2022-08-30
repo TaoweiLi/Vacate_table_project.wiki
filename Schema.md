@@ -1,6 +1,6 @@
 # Database Schema
 
-## <code>users</code>
+## `users`
 | Column name         | Data type   | Details                        |
 |---------------------|-------------|--------------------------------|
 |`id`                 | integer     | not null, primary key          |
@@ -19,7 +19,7 @@
 - `has_many` `comments`
 
 ## `restaurants_overview`
-| Column name       | Data type     | Details                        |
+| Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
 | `id`              | integer       | not null, primary key |
 | `name`            | string        | not null, indexed     |
@@ -30,13 +30,15 @@
 
 
 ## `additional_information`
+| Column name       | Data type     | Details               |
+|-------------------|---------------|-----------------------|
 | `neighborhood`    | string        |                       |
 | `operation_hours` | string        |                       |
 | `dining_style`    | string        |                       |
 | `dress_code`      | string        |                       |
 | `parking_details` | string        |                       |
 | `payment_options` | string        |                       |
-
+| `website`         | string        |                       |
 | `phone_number`    | integer       |                       |
 | `updated_at`      | datetime      | not null              |
 | `created_at`      | datetime      | not null              |
@@ -44,3 +46,23 @@
 - index on `name`
 - `has_many` `comments`
 - `has_many` `commenters`
+
+## `reviews`
+| Column name       | Data type     | Details                        |
+|-------------------|---------------|--------------------------------|
+| `id`              | integer       | not null, primary key          |
+| `rating`          | integer       | not null                       |
+| `review`          | text          | not null                       |
+| `user_id`         | integer       | not null, indexed, foreign key |
+| `reservation_id ` | integer       | not null, indexed, foreign key |
+| `restaurant_id`   | integer       | not null, indexed, foreign key |
+| `updated_at`      | datetime      | not null                       |
+| `created_at`      | datetime      | not null                       |
+
+- index on `reservation_id`
+- index on `user_id`
+- index on `restaurant_id` 
+
+
+
+
