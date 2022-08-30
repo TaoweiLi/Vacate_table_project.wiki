@@ -1,27 +1,27 @@
 ```
-
 {
  entities: {
   users: {
   　1: {
      id: 1,
-     username: "Person One",
-     email: "person1@gmail.com",
-     reservationIds: [3, 12, 20],
-     savedRestaurantIds: [1, 5, 18]
+     username: "Daisy Li",
+     email: "daisyli@gmail.com",
+     phone: 
+     reservationIds: [11, 22, 33],
+     savedRestaurantIds: [3, 9]
     },
   　2: {
      id: 2,
-     username: "Person Two",
-     email: "person2@gmail.com",
-     reservationIds: [4, 5, 7],
-     savedRestaurantIds: [6]
+     username: "Matthew Goode",
+     email: "matgo@gmail.com",
+     reservationIds: [2, 5, 8, 15],
+     savedRestaurantIds: [6, 12]
     },
   　3: {
      id: 3,
-     username: "Person Three",
-     email: "person3@gmail.com",
-     reservationIds: [14],
+     username: "Teresa Palmer",
+     email: "tp1986@gmail.com",
+     reservationIds: [7, 17]
      savedRestaurantIds: [6]
     },
   },
