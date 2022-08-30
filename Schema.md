@@ -3,7 +3,7 @@
 ## <code>users</code>
 | Column name                | Data type   | Details                        |
 |----------------------------|-------------|--------------------------------|
-|<code>id</code>             | integer     | not null, primary key          |
+|`id`             | integer     | not null, primary key          |
 |<code>first_name</code>     | string      | not null                       |
 |<code>last_name</code>     | string      | not null                       |
 |<code>email</code>          | string      | not null, indexed, unique      |
