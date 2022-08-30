@@ -4,7 +4,7 @@ Welcome to the vacateTable wiki!
 
 [vacateTable]()
 
-- [MVP list]()
+- [MVP List]()
 - [Schema]()
 - [Sample State]()
 - [Frontend Routes and Components]()
