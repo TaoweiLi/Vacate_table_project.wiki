@@ -18,7 +18,7 @@
 - `has_many` `reservations`
 - `has_many` `reviews`
 
-## `restaurants_overview`
+## `restaurants`
 | Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
 | `id`              | integer       | not null, primary key |
@@ -28,12 +28,17 @@
 | `cuisine`         | string        | not null              |
 | `expense`         | integer       |                       |
 
+- index on `name`
+- `has_many` `reviews`
+
 
 ## `additional_information`
 | Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
+| `id`              | string        |not null, primary key  |
+| `restaurant_id`   | string        |not null, foreign key  |
 | `neighborhood`    | string        |                       |
-| `operation_hours` | datetime      |                       |
+| `operation_hours` | string        |                       |
 | `dining_style`    | string        |                       |
 | `dress_code`      | string        |                       |
 | `parking_details` | string        |                       |
@@ -43,8 +48,7 @@
 | `updated_at`      | datetime      | not null              |
 | `created_at`      | datetime      | not null              |
 
-- `has_many` `reviews`
-- `has_many` `reviewers`
+- `belongs_to` `restaurant`
 
 ## `reviews`
 | Column name       | Data type     | Details                        |
@@ -61,6 +65,9 @@
 - index on `reservation_id`
 - index on `user_id`
 - index on `restaurant_id` 
+- `belongs_to` `user`
+- `belongs_to` `restaurant`
+- `belongs_to` `reservation`
 
 ## `reservations`
 | **column name** | **data type** | **details**           |
