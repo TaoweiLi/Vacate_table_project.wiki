@@ -5,7 +5,7 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - returns the user information of displayed comments, reserved restaurants, and saved restaurants
+* `GET /api/users/:id` - returns the user information
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - update account
 * `DELETE /api/users/:id` - delete account
@@ -16,8 +16,8 @@
 * `DELETE /api/session` - log out
 
 ### `restaurants`
-* `GET /api/restaurants` - list out all the restaurants available for reservation (filtered by `data`/`params`)
-* `GET /api/restaurants/:id` - returns specific restaurant(along with relevant reviews)
+* `GET /api/restaurants` - show all the restaurants
+* `GET /api/restaurants/:id` - show a specific restaurant
 
 ### `reservations`
 * `GET /api/users/:id/reservations` - show user's all the reservations
