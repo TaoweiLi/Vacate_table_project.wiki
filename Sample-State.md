@@ -15,7 +15,7 @@
      phone: 111-444-555
     },
   },
-  restaurantsOverview: {
+  restaurants: {
   　1: {
      id: 1,
      name: "Alexander's Steakhouse",
@@ -41,7 +41,7 @@
      id: 1,
      rating: 4.5
      review: "Alexander's never disappoints! ",
-     userId: 3,
+     userId: 2,
      reservationId: 23,
      restaurantId: 1,
     }
