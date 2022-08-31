@@ -27,7 +27,7 @@
     1:{
      id: 1,
      neighborhood: "SOMA",
-     operationHours: Daily 5:30 pm–9:00 pm,
+     operationHours: "Daily 5:30 pm–9:00 pm",
      dining_style: "Fine Dining",
      dress_code: "Business Casual",
      parking_details: "Valet parking is currently not available.",
