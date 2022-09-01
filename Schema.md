@@ -39,23 +39,6 @@
 - index on `name`
 - `has_many` `reviews`
 - `has_many` `reservations`
-- 
-
-
-
-| `restaurant_id`   | bigint        |not null, foreign key  |
-| `neighborhood`    | string        |                       |
-| `operation_hours` | string        |                       |
-| `dining_style`    | string        |                       |
-| `dress_code`      | string        |                       |
-| `parking_details` | string        |                       |
-| `payment_options` | string        |                       |
-| `website`         | string        |                       |
-| `phone_number`    | integer       |                       |
-| `updated_at`      | datetime      | not null              |
-| `created_at`      | datetime      | not null              |
-
-- `belongs_to` `restaurant`
 
 ## `reviews`
 | Column name       | Data type     | Details                        |
@@ -77,16 +60,16 @@
 - `belongs_to` `reservation`
 
 ## `reservations`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | bigint        | not null, primary key |
-| `date`          | datetime      | not null              |
-| `time`          | datetime      | not null              |
-| `party_size`    | integer       | not null              |
-| `restaurant_id` | bigint        | not null, foreign key |
-| `user_id`       | bigint        | not null, foreign key |
-| `updated_at`    | datetime      | not null              |
-| `created_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                   |
+|-----------------|---------------|-------------------------------|
+| `id`            | bigint        | not null, primary key         |
+| `date`          | datetime      | not null                      |
+| `time`          | datetime      | not null                      |
+| `party_size`    | integer       | not null                      |
+| `restaurant_id` | bigint        | not null, foreign key, unique |
+| `user_id`       | bigint        | not null, foreign key         |
+| `updated_at`    | datetime      | not null                      |
+| `created_at`    | datetime      | not null                      |
 
 - index on `restaurant_id`
 - index on `user_id`
