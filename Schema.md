@@ -7,7 +7,7 @@
 |`first_name`         | string      | not null                       |
 |`last_name`          | string      | not null                       |
 |`email`              | string      | not null, indexed, unique      |
-|`phone_number`       | integer     | not null                       |
+|`phone_number`       | string      | not null                       |
 |`session_token`      | string      | not null, indexed, unique      |
 |`password_digest`    | string      | not null                       |
 |`created_at`         | datetime    | not null                       |
@@ -34,7 +34,7 @@
 | `parking_details` | string        |                       |
 | `payment_options` | string        |                       |
 | `website`         | string        |                       |
-| `phone_number`    | integer       |                       |
+| `phone_number`    | string        |                       |
 
 - index on `name`
 - `has_many` `reviews`
