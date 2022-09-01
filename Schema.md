@@ -3,7 +3,7 @@
 ## `users`
 | Column name         | Data type   | Details                        |
 |---------------------|-------------|--------------------------------|
-|`id`                 | integer     | not null, primary key          |
+|`id`                 | bigint      | not null, primary key          |
 |`first_name`         | string      | not null                       |
 |`last_name`          | string      | not null                       |
 |`email`              | string      | not null, indexed, unique      |
@@ -21,22 +21,29 @@
 ## `restaurants`
 | Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
-| `id`              | integer       | not null, primary key |
+| `id`              | bigint        | not null, primary key |
 | `name`            | string        | not null, indexed     |
 | `address`         | string        | not null              |
 | `description`     | text          | not null              |
 | `cuisine`         | string        | not null              |
 | `expense`         | integer       |                       |
+| `neighborhood`    | string        |                       |
+| `operation_hours` | string        |                       |
+| `dining_style`    | string        |                       |
+| `dress_code`      | string        |                       |
+| `parking_details` | string        |                       |
+| `payment_options` | string        |                       |
+| `website`         | string        |                       |
+| `phone_number`    | integer       |                       |
 
 - index on `name`
 - `has_many` `reviews`
+- `has_many` `reservations`
+- 
 
 
-## `additional_information`
-| Column name       | Data type     | Details               |
-|-------------------|---------------|-----------------------|
-| `id`              | string        |not null, primary key  |
-| `restaurant_id`   | string        |not null, foreign key  |
+
+| `restaurant_id`   | bigint        |not null, foreign key  |
 | `neighborhood`    | string        |                       |
 | `operation_hours` | string        |                       |
 | `dining_style`    | string        |                       |
@@ -53,12 +60,12 @@
 ## `reviews`
 | Column name       | Data type     | Details                        |
 |-------------------|---------------|--------------------------------|
-| `id`              | integer       | not null, primary key          |
+| `id`              | bigint        | not null, primary key          |
 | `rating`          | integer       | not null                       |
 | `review`          | text          | not null                       |
-| `user_id`         | integer       | not null, indexed, foreign key |
-| `reservation_id ` | integer       | not null, indexed, foreign key |
-| `restaurant_id`   | integer       | not null, indexed, foreign key |
+| `user_id`         | bigint        | not null, indexed, foreign key |
+| `reservation_id ` | bigint        | not null, indexed, foreign key |
+| `restaurant_id`   | bigint        | not null, indexed, foreign key |
 | `updated_at`      | datetime      | not null                       |
 | `created_at`      | datetime      | not null                       |
 
@@ -72,12 +79,12 @@
 ## `reservations`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
+| `id`            | bigint        | not null, primary key |
 | `date`          | datetime      | not null              |
 | `time`          | datetime      | not null              |
 | `party_size`    | integer       | not null              |
-| `restaurant_id` | integer       | not null, foreign key |
-| `user_id`       | integer       | not null, foreign key |
+| `restaurant_id` | bigint        | not null, foreign key |
+| `user_id`       | bigint        | not null, foreign key |
 | `updated_at`    | datetime      | not null              |
 | `created_at`    | datetime      | not null              |
 
