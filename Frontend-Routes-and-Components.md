@@ -6,19 +6,23 @@
   - RestaurantsIndex
   - Footer
 
-- /restaurants
-  - RestaurantIndex
+- /restaurants/:restaurantId
+  - RestaurantDetails
   - ReservationForm
 
-- /reservation
-  - ReservationForm
+- /restaurants/:restaurantId/reservation/reservationId
+  - ReservationConfirmation
 
 - /search
   - SearchResultIndex
 
 - /user
-  - Reservations
   - AccountDetails
+  - ReservationIndex
+
+- /user/reservationId
+  - ReservationDetails
+  - Review
 
 - /account/register
   - SignupForm
