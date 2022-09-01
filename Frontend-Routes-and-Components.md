@@ -3,11 +3,11 @@
 - /
   - NavBarComponent
   - SearchBar
-  - ResturantsIndex
+  - RestaurantsIndex
   - Footer
 
-- /resturants
-  - ResturantIndex
+- /restaurants
+  - RestaurantIndex
   - ReservationForm
 
 - /reservation
