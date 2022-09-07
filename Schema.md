@@ -22,6 +22,7 @@
 | Column name       | Data type     | Details               |
 |-------------------|---------------|-----------------------|
 | `id`              | bigint        | not null, primary key |
+| `img`             | text          | not null              |
 | `name`            | string        | not null, indexed     |
 | `address`         | string        | not null              |
 | `description`     | text          | not null              |
