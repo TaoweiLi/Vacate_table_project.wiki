@@ -10,8 +10,8 @@ vacateTable is a clone project of openTable. On vacateTable users are able to se
 - Unsigned user can not allowed to access certain features(making reservation & rating restaurants).
 
 ### 3. Restaurants(3 days)
-- Different restaurant categories show on the home page(Wine tasting, Award Winning, Order takeout).
-- Each restaurant page include restaurant information(Overview, Photos, Menu, Reviews) and a side reservation form.
+- Different restaurant categories show on the home page(New to Vacate Table, Award Winning, Order takeout).
+- Each restaurant page include restaurant information(Overview, Reviews) and a side reservation form.
 
 ### 4. Reservations(3 days)
 - User can make reservations through reservation form on home page or on each restaurant's page.
